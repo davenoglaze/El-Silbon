@@ -1,0 +1,10 @@
+{
+  "name": "el-silbon",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "El Silbón: website, accounts, matchmaking and live rooms in one small server",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" }
+}
